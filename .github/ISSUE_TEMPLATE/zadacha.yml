@@ -1,0 +1,25 @@
+name: Задача
+description: Новое дело со сроком. Срок обязателен, по нему GitCloud показывает, что просрочено.
+body:
+  - type: textarea
+    id: chto
+    attributes:
+      label: Что нужно
+      description: Коротко, что сделать и зачем.
+    validations:
+      required: true
+  - type: input
+    id: gotovo
+    attributes:
+      label: Готово, когда
+      description: По какому признаку видно, что сделано.
+    validations:
+      required: true
+  - type: input
+    id: srok
+    attributes:
+      label: Срок
+      description: "День, к которому нужно: ДД.ММ.ГГГГ. Поменять потом: поправить это поле в описании Issue."
+      placeholder: "17.12.2026"
+    validations:
+      required: true
